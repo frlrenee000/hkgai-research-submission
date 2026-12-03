@@ -23,7 +23,6 @@ Without installing dependencies, run `python3 -m unittest discover -s tests -v`;
 Submit a separate repository, exact commit SHA, the ZIP produced from that same commit, and REPORT.md. Do not push to the question repository. `git archive --format=zip --prefix=hkgai-research-solution/ HEAD -o ../hkgai-research-source.zip` creates the matching source archive. The SHA and archive checksum are provided separately so the archive need not contain its own hash.
 
 ## AI use and effort
-## AI use and effort
 
 I used ChatGPT/Codex to help interpret the requirements, implement DAG reconstruction and surviving-unit attribution, develop automated tests, and draft the report, including the NFT and smart-contract design branches.
 
