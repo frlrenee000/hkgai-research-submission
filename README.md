@@ -24,4 +24,4 @@ Submit a separate repository, exact commit SHA, the ZIP produced from that same 
 
 ## AI use and effort
 
-AI assistance (ChatGPT/Codex) was used to interpret the task, implement replay and tests, draft the report and run automated checks. The automated checks are documented in VALIDATION.txt. No human review by the candidate is claimed. Before submission, the candidate should personally rerun the commands, inspect merge/tombstone semantics and explain the score limitations and design choices. The candidate should replace this paragraph with an accurate account of what they personally checked and add their actual approximate effort; the suggested 4–6 hours is not a claim of time spent.
+AI assistance (ChatGPT/Codex) was used to interpret the task, implement replay and tests, draft the report and run automated checks. The automated checks are documented in VALIDATION.txt. No human review by the candidate is claimed. Before submission, the candidate should personally rerun the commands, inspect merge/tombstone semantics and explain the score limitations and design choices. 
