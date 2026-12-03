@@ -26,6 +26,6 @@ Submit a separate repository, exact commit SHA, the ZIP produced from that same 
 
 I used ChatGPT/Codex to help interpret the requirements, implement DAG reconstruction and surviving-unit attribution, develop automated tests, and draft the report, including the NFT and smart-contract design branches.
 
-The AI-assisted workflow ran the unittest suite, which passed all 14 test methods. I personally reran the automated tests and checked the demo outputs, including the contribution scores and the preservation of earlier versions after deletion.
+The AI-assisted workflow ran the unittest suite, which passed all 14 test methods. I personally reran the automated tests and reviewed the demo outputs against the supplied version history. I checked the contribution scores, verified that deleting a unit preserved earlier versions, and reviewed the tests for unresolved and explicitly resolved merge conflicts. I also reviewed the report to ensure that surviving-unit attribution was clearly distinguished from causal contribution and legal ownership.
 
 Approximate total effort, including implementation, review, testing and documentation: 4 hours.
