@@ -1,0 +1,5 @@
+{"scores": {"A": 1.0}, "units": {"lyrics": {"actor": "A", "value": "first draft"}}, "version": "v1"}
+{"scores": {"A": 0.5, "AI": 0.5}, "units": {"lyrics": {"actor": "A", "value": "first draft"}, "melody": {"actor": "AI", "value": "theme"}}, "version": "v2a"}
+{"scores": {"B": 1.0}, "units": {"lyrics": {"actor": "B", "value": "revised draft"}}, "version": "v2b"}
+{"scores": {"AI": 0.3333333333333333, "C": 0.6666666666666666}, "units": {"arrangement": {"actor": "C", "value": "strings"}, "lyrics": {"actor": "C", "value": "merged draft"}, "melody": {"actor": "AI", "value": "theme"}}, "version": "v3"}
+{"scores": {"C": 1.0}, "units": {"arrangement": {"actor": "C", "value": "strings"}, "lyrics": {"actor": "C", "value": "merged draft"}}, "version": "v4"}

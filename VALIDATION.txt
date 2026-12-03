@@ -1,0 +1,24 @@
+Executed 2026-12-03 using Python 3.12.
+Command: python3 -m unittest discover -s tests -v
+14 test methods, including 14 invalid-input subcases.
+pytest was not executed: unavailable locally, and dependency installation blocked by DNS.
+
+test_conflict_requires_explicit_resolution (test_assessment.AssessmentTests.test_conflict_requires_explicit_resolution) ... ok
+test_diamond_does_not_double_count (test_assessment.AssessmentTests.test_diamond_does_not_double_count) ... ok
+test_history_and_exact_scores (test_assessment.AssessmentTests.test_history_and_exact_scores) ... ok
+test_invalid (test_assessment.AssessmentTests.test_invalid) ... ok
+test_isolation_nested_values (test_assessment.AssessmentTests.test_isolation_nested_values) ... ok
+test_long_chain_without_recursion_limit (test_assessment.AssessmentTests.test_long_chain_without_recursion_limit) ... ok
+test_merge (test_assessment.AssessmentTests.test_merge) ... ok
+test_normalization_and_noop_policy (test_assessment.AssessmentTests.test_normalization_and_noop_policy) ... ok
+test_order_and_parent_permutation (test_assessment.AssessmentTests.test_order_and_parent_permutation) ... ok
+test_replacement_and_reintroduction (test_assessment.AssessmentTests.test_replacement_and_reintroduction) ... ok
+test_root (test_assessment.AssessmentTests.test_root) ... ok
+test_same_value_distinct_writes_are_provenance_conflict (test_assessment.AssessmentTests.test_same_value_distinct_writes_are_provenance_conflict) ... ok
+test_tombstone_prevents_silent_resurrection (test_assessment.AssessmentTests.test_tombstone_prevents_silent_resurrection) ... ok
+test_unknown_empty_and_whole_graph_validation (test_assessment.AssessmentTests.test_unknown_empty_and_whole_graph_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.006s
+
+OK

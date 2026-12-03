@@ -1,0 +1,7 @@
+[
+  {"id":"v1","parents":[],"actor":"A","ops":[{"op":"set","unit":"lyrics","value":"first draft"}]},
+  {"id":"v2a","parents":["v1"],"actor":"AI","ops":[{"op":"set","unit":"melody","value":"theme"}]},
+  {"id":"v2b","parents":["v1"],"actor":"B","ops":[{"op":"set","unit":"lyrics","value":"revised draft"}]},
+  {"id":"v3","parents":["v2a","v2b"],"actor":"C","ops":[{"op":"set","unit":"lyrics","value":"merged draft"},{"op":"set","unit":"arrangement","value":"strings"}]},
+  {"id":"v4","parents":["v3"],"actor":"B","ops":[{"op":"delete","unit":"melody"}]}
+]
