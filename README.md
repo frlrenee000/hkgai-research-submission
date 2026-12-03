@@ -23,5 +23,10 @@ Without installing dependencies, run `python3 -m unittest discover -s tests -v`;
 Submit a separate repository, exact commit SHA, the ZIP produced from that same commit, and REPORT.md. Do not push to the question repository. `git archive --format=zip --prefix=hkgai-research-solution/ HEAD -o ../hkgai-research-source.zip` creates the matching source archive. The SHA and archive checksum are provided separately so the archive need not contain its own hash.
 
 ## AI use and effort
+## AI use and effort
 
-AI assistance (ChatGPT/Codex) was used to interpret the task, implement replay and tests, draft the report and run automated checks. The automated checks are documented in VALIDATION.txt. No human review by the candidate is claimed. Before submission, the candidate should personally rerun the commands, inspect merge/tombstone semantics and explain the score limitations and design choices. 
+I used ChatGPT/Codex to help interpret the requirements, implement DAG reconstruction and surviving-unit attribution, develop automated tests, and draft the report, including the NFT and smart-contract design branches.
+
+The AI-assisted workflow ran the unittest suite, which passed all 14 test methods. I personally reran the automated tests and checked the demo outputs, including the contribution scores and the preservation of earlier versions after deletion.
+
+Approximate total effort, including implementation, review, testing and documentation: 4 hours.
